@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Sagar Singh 👋
 
-<!--
-**sagarsinghdeveloper/sagarsinghdeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer | WordPress | Elementor | Frontend Development
 
-Here are some ideas to get you started:
+I'm a web developer interested in building modern, responsive, and user-friendly websites. I work with WordPress, Elementor, HTML, CSS, and JavaScript to create useful digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 💻 Interested in Website Development and Frontend Development
+- 🌐 Working with WordPress and Elementor
+- 📈 Also interested in SEO and website optimization
+- 🏢 Associated with Digital Future Solution
+- 🇮🇳 Based in India
+
+## 🛠️ Skills & Technologies
+
+- **Website Development:** WordPress, Elementor
+- **Frontend:** HTML, CSS, JavaScript
+- **SEO:** On-Page SEO, Technical SEO, Local SEO
+- **Tools:** GitHub
+
+## 🌐 Portfolio
+
+Check out my portfolio:
+
+[Visit My Portfolio](https://sagarsinghdeveloper.github.io/personal-portfolio/)
+
+## 🤝 Connect With Me
+
+- **GitHub:** [@sagarsinghdeveloper](https://github.com/sagarsinghdeveloper)
+- **Portfolio:** [Developer Sagar Singh](https://sagarsinghdeveloper.github.io/personal-portfolio/)
+
+---
+
+*Building websites and learning something new every day.*
